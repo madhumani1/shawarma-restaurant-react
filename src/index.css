@@ -1,3 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+@theme {
+  --color-pshwrma-black: #000000;
+  --color-pshwrma-gold: #C3A23E;
+  --color-pshwrma-tan: #D9C8A9;
+  --color-pshwrma-neutral: #939598;
+  --color-pshwrma-white: #FFFFFF;
+}
+
 :root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;

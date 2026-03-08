@@ -5,6 +5,15 @@
   text-align: center;
 }
 
+button {
+  background-color: #0e4103;  /* nice blue */
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+}
+
 .logo {
   height: 6em;
   padding: 1.5em;
